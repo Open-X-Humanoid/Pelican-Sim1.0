@@ -75,6 +75,17 @@ online skeleton renderer. The fine-tuning guide uses
 
 ## News
 
+- **2026-12-13** — 🏆 Pelican-Sim 1.0 ranks **#1** on [RoboQuiz T2 (Physical Foresight)](https://roboquiz.github.io/?track=T2),
+  averaging **59.2** across six capabilities. It achieves the **lowest end-effector (EE) error** of all five models
+  in each of the five test conditions. Its overall EE error is **8.2 mm**, **39% lower** than runner-up LingBot-VA's 13.5 mm.
+
+  <img src="assets/roboquiz_overall.png" width="100%" alt="RoboQuiz six-capability averages. Pelican-Sim leads T2 with 59.2, followed by LingBot-VA with 57.6.">
+
+  <details>
+    <summary>View the T2 leaderboard with prediction scores and EE errors</summary>
+    <img src="assets/roboquiz_t2.png" width="100%" alt="Pelican-Sim ranks first with a prediction score of 58.3 and the lowest EE error at 8.2 mm.">
+  </details>
+
 - **2026-11-07** — [Multi-view RoboDojo](#multi-view-robodojo) fine-tuning and inference: the head camera and both
   wrist cameras on one canvas, rolled out chunk by chunk to the end of the episode (`infer_robodojo_mv.sh`).
 - **2026-11-05** — Fine-tuning code and a [RoboDojo fine-tuning guide](docs/finetune_robodojo.md).
