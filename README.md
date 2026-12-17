@@ -75,6 +75,7 @@ online skeleton renderer. The fine-tuning guide uses
 
 ## News
 
+- **2026-12-17** — 🎉 [Pelican-Sim 1.0](https://arxiv.org/abs/2609.12036) has been accepted to **ICLR 2027**! Congratulations to all the authors!
 - **2026-12-10** — 🏆 Pelican-Sim 1.0 ranks **#1** on [RoboQuiz T2 (Physical Foresight)](https://roboquiz.github.io/?track=T2),
   averaging **59.2** across six capabilities. It achieves the **lowest end-effector (EE) error** of all five models
   in each of the five test conditions. Its overall EE error is **8.2 mm**, **39% lower** than runner-up LingBot-VA's 13.5 mm.
